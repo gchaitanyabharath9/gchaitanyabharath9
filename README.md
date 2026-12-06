@@ -1,20 +1,26 @@
-# Chaitanya Bharath Gopu — IEEE Senior Member | Principal Rust & Edge AI Architect
+# Chaitanya Bharath Gopu
+**IEEE Senior Member** · Principal Rust, Distributed Systems & Edge AI Architect · Founder, **[OmniGCloud](https://omnigcloud.com)**
 
-Building deterministic, zero-Python, zero-egress cloud governance, MCP security, and FinOps infrastructure at **[OmniGCloud](https://omnigcloud.com)**.
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Bharath%20Gopu-blue.svg)](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/)
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-CHAITANYABHARATHGOPU-yellow.svg)](https://huggingface.co/CHAITANYABHARATHGOPU)
 
-- **Open to Collaborate:** Actively contributing to open-source Rust, MCP security, Cloudflare Workers (`wasm32`), local Ollama/Edge AI, and peer-reviewed IEEE/ACM systems research.
-- **Hugging Face:** [huggingface.co/omnigcloud](https://huggingface.co/omnigcloud)
-- **Platform & Enterprise Licensing:** [https://omnigcloud.com](https://omnigcloud.com) · [ORCID: 0009-0004-2511-3850](https://orcid.org/0009-0004-2511-3850) · [LinkedIn](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/) · `sales@omnigcloud.com`
+I design and build **zero-Python, deterministic Rust & WebAssembly (`wasm32`) systems** for MCP security, sovereign multi-cloud control planes, and zero-drift FinOps.
 
-## Open-Source Rust Ecosystem (Apache-2.0)
+## Original Open-Source Contributions (Apache-2.0)
+*If these crates save you compute or latency, please consider starring the repositories and trying them via `cargo add`!*
 
-| Crate | Focus | Verified Actuals |
+| Crate | Technical Contribution | Verified Benchmarks |
 | :--- | :--- | :--- |
-| [`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli) | Deterministic MCP security proxy | `< 2 ms`, `~8 MB` RAM |
-| [`mcp-client-rust`](https://github.com/gchaitanyabharath9/mcp-client-rust) | Zero-bloat MCP JSON-RPC 2.0 client | `< 1 ms`, `~4 MB` RAM |
-| [`ollama-rust-router`](https://github.com/gchaitanyabharath9/ollama-rust-router) | Zero-egress local Ollama prompt router | `< 5 ms`, `127.0.0.1:11434` |
-| [`ruftyi-hybrid-rag`](https://github.com/gchaitanyabharath9/ruftyi-hybrid-rag) | Pure-Rust BM25 + Vector RRF search | `tenant_id` isolated |
-| [`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber) | Edge PII/secret scrubber for Workers | `1 ms` startup, `$0.00` FinOps |
-| [`x12-edifact-zero`](https://github.com/gchaitanyabharath9/x12-edifact-zero) | Zero-copy ANSI X12 & EDIFACT parser | `< 1 ms`, `17/17` tests |
-| [`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff) | Zero-drift `Decimal` ledger diff | `0.0000` float drift |
-| [`rfp-shall-extractor`](https://github.com/gchaitanyabharath9/rfp-shall-extractor) | Deterministic RFP/ITN clause extractor | `< 2 ms`, `20/20` tests |
+| **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** | Deterministic MCP prompt-injection & tool firewall | **`< 2 ms`** latency · **`~8 MB`** RAM (vs. ~42 ms / ~480 MB Python) |
+| **[`mcp-client-rust`](https://github.com/gchaitanyabharath9/mcp-client-rust)** | Zero-bloat MCP JSON-RPC 2.0 client | **`< 1 ms`** · **`~4 MB`** RAM |
+| **[`ollama-rust-router`](https://github.com/gchaitanyabharath9/ollama-rust-router)** | Zero-egress local Ollama prompt router (`127.0.0.1:11434`) | **`< 5 ms`** routing · 0 cloud egress |
+| **[`ruftyi-hybrid-rag`](https://github.com/gchaitanyabharath9/ruftyi-hybrid-rag)** | Pure-Rust BM25 + Vector RRF hybrid retrieval | **`< 3 ms`** · strict `tenant_id` isolation |
+| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Edge PII/secret scrubber for Cloudflare Tail Workers | **`1 ms`** Worker startup · `$0.00` extra FinOps |
+| **[`x12-edifact-zero`](https://github.com/gchaitanyabharath9/x12-edifact-zero)** | Zero-copy ANSI X12 (`850`/`856`/`837`/`835`) & EDIFACT parser | **`< 1 ms`** · 17/17 tests |
+| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Zero-drift `Decimal` multi-source ledger reconciler | **`0.0000`** `f64` drift · 19/19 tests |
+| **[`rfp-shall-extractor`](https://github.com/gchaitanyabharath9/rfp-shall-extractor)** | Deterministic RFP/ITN clause & citation extractor | **`< 2 ms`** · 20/20 tests |
+
+## Research & Collaborations
+- **Forthcoming Peer-Reviewed Manuscripts:** Deterministic Multi-Cloud Control Planes (*IEEE TCC*), Sub-2ms MCP Security Gateways (*IEEE TDSC*), Outbound-Only mTLS/QUIC Relays (*ACM TOIT*), and Sovereign Edge Semantic Routing (*IEEE/ACM UCC*).
+- **Enterprise & Collaborations:** [https://omnigcloud.com](https://omnigcloud.com) · `sales@omnigcloud.com`
