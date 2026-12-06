@@ -4,7 +4,7 @@ Building deterministic, zero-Python, zero-egress cloud governance, MCP security,
 
 - **Open to Collaborate:** Actively contributing to open-source Rust, MCP security, Cloudflare Workers (`wasm32`), local Ollama/Edge AI, and peer-reviewed IEEE/ACM systems research.
 - **Hugging Face:** [huggingface.co/omnigcloud](https://huggingface.co/omnigcloud)
-- **Platform & Enterprise Licensing:** [https://omnigcloud.com](https://omnigcloud.com) · [LinkedIn](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/) · `sales@omnigcloud.com`
+- **Platform & Enterprise Licensing:** [https://omnigcloud.com](https://omnigcloud.com) · [ORCID: 0009-0004-2511-3850](https://orcid.org/0009-0004-2511-3850) · [LinkedIn](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/) · `sales@omnigcloud.com`
 
 ## Open-Source Rust Ecosystem (Apache-2.0)
 
