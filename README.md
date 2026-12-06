@@ -23,3 +23,9 @@ Principal Enterprise Architect specializing in **Java, Enterprise Middleware, Di
 ## Hugging Face & Independent Research
 - **Models, Parquet Datasets & Playground:** [huggingface.co/CHAITANYABHARATHGOPU](https://huggingface.co/CHAITANYABHARATHGOPU)
 - **Forthcoming Peer-Reviewed Manuscripts:** Deterministic Multi-Cloud Control Planes (*IEEE TCC*), Sub-2ms MCP Security Gateways (*IEEE TDSC*), Outbound-Only mTLS/QUIC Relays (*ACM TOIT*), and Sovereign Edge Semantic Routing (*IEEE/ACM UCC*).
+
+### Multi-Language Ecosystem (Go & Python)
+| Repo | Language | Focus |
+| :--- | :---: | :--- |
+| **[`go-cloud-guard`](https://github.com/gchaitanyabharath9/go-cloud-guard)** | Go 1.22+ | OpenTelemetry PII scrubber (`pkg/otelscrub`) & outbound-only mTLS relay (`pkg/mtlsrelay`) |
+| **[`py-agentic-eval`](https://github.com/gchaitanyabharath9/py-agentic-eval)** | Python 3.10+ | LangChain/LangGraph MCP security evaluation & Rust vs. Python benchmark suite |
