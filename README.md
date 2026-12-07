@@ -7,21 +7,21 @@
 
 Bridging **60% modern systems & AI infrastructure** (**Rust** data plane, **Go** cloud control plane, **Python** AI evaluation, **Kubernetes/OpenShift/Terraform/OpenTelemetry**) with **40% mission-critical enterprise scale** (**19+ years of Java/Spring Boot** & distributed systems).
 
-## Open-Source Rust Data Plane (Apache-2.0)
+## Open-Source Rust (Apache-2.0)
 
-| Crate | Technical Contribution | Verified Benchmarks |
+Published on crates.io with tests, CI and reproducible benchmarks. Numbers are measured against a Python baseline; method and hardware are in each article.
+
+| Crate | What it does | Measured |
 | :--- | :--- | :--- |
-| **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** | Deterministic MCP prompt-injection & tool firewall | **`< 2 ms`** latency · **`~8 MB`** RAM |
-| **[`mcp-client-rust`](https://github.com/gchaitanyabharath9/mcp-client-rust)** | Zero-bloat MCP JSON-RPC 2.0 client | **`< 1 ms`** · **`~4 MB`** RAM |
-| **[`ollama-rust-router`](https://github.com/gchaitanyabharath9/ollama-rust-router)** | Zero-egress local Ollama prompt router (`127.0.0.1:11434`) | **`< 5 ms`** routing · 0 cloud egress |
-| **[`ruftyi-hybrid-rag`](https://github.com/gchaitanyabharath9/ruftyi-hybrid-rag)** | Pure-Rust BM25 + Vector RRF hybrid retrieval | **`< 3 ms`** · strict `tenant_id` isolation |
-| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Edge PII/secret scrubber for Cloudflare Tail Workers | **`1 ms`** Worker startup · `$0.00` extra FinOps |
-| **[`x12-edifact-zero`](https://github.com/gchaitanyabharath9/x12-edifact-zero)** | Zero-copy ANSI X12 (`850`/`856`/`837`/`835`) & EDIFACT parser | **`< 1 ms`** · 17/17 tests |
-| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Zero-drift `Decimal` multi-source ledger reconciler | **`0.0000`** `f64` drift · 19/19 tests |
-| **[`rfp-shall-extractor`](https://github.com/gchaitanyabharath9/rfp-shall-extractor)** | Deterministic RFP/ITN clause & citation extractor | **`< 2 ms`** · 20/20 tests |
+| **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** | Fail-closed policy gate for MCP tool calls (SQL checked on the syntax tree) | ~18-21x faster than a Python (sqlglot) baseline on the SQL checks; ~4 MB binary |
+| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff with exact `Decimal` math and a SHA-256 fingerprint | 1M rows: 917 ms vs 4,797 ms in Python (5.2x), 1.8x less memory; 0.27 MB binary |
+| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Secret/PII scrubber for Cloudflare Tail Worker logs (Rust, compiles to WASM) | ~27-36x faster than a comparable Python regex version |
 
-## Multi-Language Control Plane & AI Evaluation (Go & Python)
-| Repo | Language | Focus |
-| :--- | :---: | :--- |
-| **[`go-cloud-guard`](https://github.com/gchaitanyabharath9/go-cloud-guard)** | Go 1.22+ | OpenTelemetry PII scrubber (`pkg/otelscrub`) & outbound-only mTLS relay (`pkg/mtlsrelay`) |
-| **[`py-agentic-eval`](https://github.com/gchaitanyabharath9/py-agentic-eval)** | Python 3.10+ | LangChain/LangGraph MCP security evaluation & Rust vs. Python benchmark suite |
+## Early-stage repositories (placeholders, not usable yet)
+
+These are skeletons with a smoke test. They carry no benchmarks or production claims.
+
+`mcp-client-rust` · `ollama-rust-router` · `ruftyi-hybrid-rag` · `x12-edifact-zero` · `rfp-shall-extractor` · `go-cloud-guard` · `py-agentic-eval`
+
+## Writing
+Technical articles on Hashnode (canonical), DEV.to and LinkedIn describe the three crates above, including their limits.
