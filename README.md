@@ -27,7 +27,7 @@ Technical write-ups, including the limits and the bugs I found:
 - [Exact money in Rust: order-independent ledger diffs without f64](https://chaitanyabharathgopu.hashnode.dev/exact-money-in-rust-order-independent-ledger-diffs-without-f64-decimal-vs-integer-cents-measured)
 - [Scrubbing secrets from edge logs with Cloudflare Tail Workers and Rust/WASM: design, limits and a quadratic bug](https://chaitanyabharathgopu.hashnode.dev/scrubbing-secrets-from-edge-logs-with-cloudflare-tail-workers-and-rust-wasm-design-limits-and-a-quadratic-bug)
 
-## Preprints (Zenodo, not peer reviewed)
+## Preprints (Zenodo)
 
 Analytical and simulation studies on distributed-systems reliability. Each record includes the paper and a package of scripts and data that regenerates every table and figure. Every abstract states what is assumed and what was not measured.
 
