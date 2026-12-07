@@ -17,11 +17,5 @@ Published on crates.io with tests, CI and reproducible benchmarks. Numbers are m
 | **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff with exact `Decimal` math and a SHA-256 fingerprint | 1M rows: 917 ms vs 4,797 ms in Python (5.2x), 1.8x less memory; 0.27 MB binary |
 | **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Secret/PII scrubber for Cloudflare Tail Worker logs (Rust, compiles to WASM) | ~27-36x faster than a comparable Python regex version |
 
-## Early-stage repositories (placeholders, not usable yet)
-
-These are skeletons with a smoke test. They carry no benchmarks or production claims.
-
-`mcp-client-rust` · `ollama-rust-router` · `ruftyi-hybrid-rag` · `x12-edifact-zero` · `rfp-shall-extractor` · `go-cloud-guard` · `py-agentic-eval`
-
 ## Writing
 Technical articles on Hashnode (canonical), DEV.to and LinkedIn describe the three crates above, including their limits.
