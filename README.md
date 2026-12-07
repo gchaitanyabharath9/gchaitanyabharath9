@@ -27,6 +27,17 @@ Technical write-ups, including the limits and the bugs I found:
 - [Exact money in Rust: order-independent ledger diffs without f64](https://chaitanyabharathgopu.hashnode.dev/exact-money-in-rust-order-independent-ledger-diffs-without-f64-decimal-vs-integer-cents-measured)
 - [Scrubbing secrets from edge logs with Cloudflare Tail Workers and Rust/WASM: design, limits and a quadratic bug](https://chaitanyabharathgopu.hashnode.dev/scrubbing-secrets-from-edge-logs-with-cloudflare-tail-workers-and-rust-wasm-design-limits-and-a-quadratic-bug)
 
+## Preprints (Zenodo, not peer reviewed)
+
+Analytical and simulation studies on distributed-systems reliability. Each record includes the paper and a package of scripts and data that regenerates every table and figure. Every abstract states what is assumed and what was not measured.
+
+- [How Much Do Cells Buy? Blast Radius and Availability Limits of a Four-Plane Reference Architecture](https://doi.org/10.5281/zenodo.24950541) (2026)
+- [Fail-Closed Gates and Unblockable Rollback for Staged Modernization: Two State Machines Proved and Checked Exhaustively on Small Models](https://doi.org/10.5281/zenodo.24950555) (2026)
+- [Recall, Storage and Budget Limits of Error-Biased Tail Sampling: Analysis, Simulation and a Public-Trace Check](https://doi.org/10.5281/zenodo.24950557) (2026)
+- [Residual Risk of Layered Policy Gates: Bounds on Undetected Violations Under Dependence](https://doi.org/10.5281/zenodo.24950560) (2026)
+- [Bounding Cutover Loss by Cohort Fraction in Strangler-Style Traffic Shifting](https://doi.org/10.5281/zenodo.24950562) (2026)
+- [The Resilience Premium as a Control Set-Point: Closed-Form Headroom and the Stability Region of a PI Capacity Controller](https://doi.org/10.5281/zenodo.24950564) (2026)
+
 ## Hugging Face (research prototypes, synthetic data)
 
 Smoke-test datasets and one small classifier. These are pipeline demonstrations, not benchmarks, and none is validated for real-world use.
