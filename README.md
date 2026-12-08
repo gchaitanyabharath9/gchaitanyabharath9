@@ -1,6 +1,6 @@
 # Chaitanya Bharath Gopu
 
-**Systems & security engineer · IEEE Senior Member** · Rust, Go, Python, Kubernetes · 19+ years of Java/Spring Boot and distributed systems
+**Enterprise & cloud architect · IEEE Senior Member** · Rust, Go, Python, Kubernetes · 19+ years of Java/Spring Boot and distributed systems
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Bharath%20Gopu-blue.svg)](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/)
