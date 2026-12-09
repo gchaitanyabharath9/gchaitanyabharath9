@@ -31,12 +31,12 @@ Technical write-ups, including the limits and the bugs I found:
 
 Analytical and simulation studies on distributed-systems reliability. Each record includes the paper and a package of scripts and data that regenerates every table and figure. Every abstract states what is assumed and what was not measured.
 
-- [How Much Do Cells Buy? Blast Radius and Availability Limits of a Four-Plane Reference Architecture](https://doi.org/10.5281/zenodo.24950541) (2026)
-- [Fail-Closed Gates and Unblockable Rollback for Staged Modernization: Two State Machines Proved and Checked Exhaustively on Small Models](https://doi.org/10.5281/zenodo.24950555) (2026)
-- [Recall, Storage and Budget Limits of Error-Biased Tail Sampling: Analysis, Simulation and a Public-Trace Check](https://doi.org/10.5281/zenodo.24950557) (2026)
-- [Residual Risk of Layered Policy Gates: Bounds on Undetected Violations Under Dependence](https://doi.org/10.5281/zenodo.24950560) (2026)
-- [Bounding Cutover Loss by Cohort Fraction in Strangler-Style Traffic Shifting](https://doi.org/10.5281/zenodo.24950562) (2026)
-- [The Resilience Premium as a Control Set-Point: Closed-Form Headroom and the Stability Region of a PI Capacity Controller](https://doi.org/10.5281/zenodo.24950564) (2026)
+- [How Much Do Cells Buy? Blast Radius and Availability Limits of a Four-Plane Reference Architecture](https://doi.org/10.5281/zenodo.24950540) (2026)
+- [Fail-Closed Gates and Unblockable Rollback for Staged Modernization: Two State Machines Proved and Checked Exhaustively on Small Models](https://doi.org/10.5281/zenodo.24950554) (2026)
+- [Recall, Storage and Budget Limits of Error-Biased Tail Sampling: Analysis, Collector Measurements and a Public-Trace Check](https://doi.org/10.5281/zenodo.24950556) (2026)
+- [Residual Risk of Layered Policy Gates: Bounds on Undetected Violations Under Dependence](https://doi.org/10.5281/zenodo.24950559) (2026)
+- [Bounding Cutover Loss by Cohort Fraction in Strangler-Style Traffic Shifting](https://doi.org/10.5281/zenodo.24950561) (2026)
+- [The Resilience Premium as a Control Set-Point: Closed-Form Headroom and the Stability Region of a PI Capacity Controller](https://doi.org/10.5281/zenodo.24950563) (2026)
 
 ## Hugging Face (research prototypes, synthetic data)
 
