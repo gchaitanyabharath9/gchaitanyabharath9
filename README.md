@@ -7,15 +7,15 @@
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-CHAITANYABHARATHGOPU-yellow.svg)](https://huggingface.co/CHAITANYABHARATHGOPU)
 [![Writing](https://img.shields.io/badge/Writing-Hashnode-2962ff.svg)](https://chaitanyabharathgopu.hashnode.dev)
 
-I build small, testable Rust components for the edge and for AI-agent infrastructure, and I publish what they do and where they fall short. Everything below is open source (Apache-2.0), and every number is measured with the method and hardware stated in the repo or article.
+I build small, testable Rust components for the edge and for AI-agent infrastructure, and I publish what they do and where they fall short. The code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0. Every number is measured with the method and hardware stated in the repo or article.
 
 ## Open-source Rust
 
 | Project | What it does | Measured |
 | :--- | :--- | :--- |
-| **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** | Fail-closed policy gate for Model Context Protocol (MCP) tool calls. SQL is checked on the syntax tree, not with regexes. | About 18-21x faster than a Python (sqlglot) baseline on the SQL checks; roughly 4 MB binary |
-| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff using exact `Decimal` arithmetic and a SHA-256 fingerprint. | 1M rows: 917 ms vs 4,797 ms in Python (5.2x), 1.8x less memory |
-| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Secret and PII scrubber for Cloudflare Tail Worker logs (Rust, compiles to WASM). | About 27-36x faster than a comparable Python regex version |
+| **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** | Fail-closed policy checks for Model Context Protocol (MCP) tool calls: tool allowlists, read-only SQL rules (checked on the syntax tree, not with regexes) and tool pinning. Current release 0.4.0; 0.3.0 and 0.3.1 are yanked (advisory [GHSA-j2qx-v39v-r3q9](https://github.com/gchaitanyabharath9/mcp-guard-cli/security/advisories/GHSA-j2qx-v39v-r3q9)). | About 19-21x faster than a Python (sqlglot) baseline on the SQL checks, in-process on one machine; about 5.2 MB binary (Windows x86_64) |
+| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff using exact `Decimal` arithmetic and a SHA-256 fingerprint. | 1M rows end to end: 1,685 ms vs 6,393 ms in Python (3.8x), 1.8x less peak memory, on one machine |
+| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Redacts query-string secrets, Bearer tokens and email addresses from Cloudflare Tail Worker logs (Rust, compiles to WASM). Not a general PII detector. | About 11-21x faster than a comparable Python regex version (medians on one machine) |
 
 Each repo ships with tests, CI, a security policy and a benchmark you can re-run.
 
