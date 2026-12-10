@@ -25,18 +25,18 @@ Each of these repos ships with tests, CI and a security policy, and each publish
 
 | Project | What it does |
 | :--- | :--- |
-| **[`mcp-client-rust`](https://github.com/gchaitanyabharath9/mcp-client-rust)** | A small blocking MCP stdio client library and CLI: spawns a server, negotiates a protocol version, and uses its tools, resources and prompts. Tested against `mcp-guard-cli`'s server. |
-| **[`ollama-rust-router`](https://github.com/gchaitanyabharath9/ollama-rust-router)** | Rule-based router that picks a local Ollama model per task, with fallback models and retries. |
-| **[`ruftyi-hybrid-rag`](https://github.com/gchaitanyabharath9/ruftyi-hybrid-rag)** | In-memory hybrid retrieval: per-tenant BM25 and cosine vector search fused with Reciprocal Rank Fusion, with save/load and score explanations. |
-| **[`x12-edifact-zero`](https://github.com/gchaitanyabharath9/x12-edifact-zero)** | Borrowing tokenizer for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader. |
-| **[`rfp-shall-extractor`](https://github.com/gchaitanyabharath9/rfp-shall-extractor)** | Extracts "shall/must" obligation sentences from plain-text or Markdown RFPs, with exact line and byte citations. |
+| **[`mcp-client-stdio`](https://github.com/gchaitanyabharath9/mcp-client-stdio)** | A small blocking MCP stdio client library and CLI: spawns a server, negotiates a protocol version, and uses its tools, resources and prompts. Tested against `mcp-guard-cli`'s server. |
+| **[`ollama-router`](https://github.com/gchaitanyabharath9/ollama-router)** | Rule-based router that picks a local Ollama model per task, with fallback models and retries. |
+| **[`hybrid-search`](https://github.com/gchaitanyabharath9/hybrid-search)** | In-memory hybrid retrieval: per-tenant BM25 and cosine vector search fused with Reciprocal Rank Fusion, with save/load and score explanations. |
+| **[`x12-edifact-parser`](https://github.com/gchaitanyabharath9/x12-edifact-parser)** | Borrowing tokenizer for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader. |
+| **[`rfp-requirements`](https://github.com/gchaitanyabharath9/rfp-requirements)** | Extracts "shall/must" obligation sentences from plain-text or Markdown RFPs, with exact line and byte citations. |
 
 ### Go and Python
 
 | Project | What it does |
 | :--- | :--- |
-| **[`go-cloud-guard`](https://github.com/gchaitanyabharath9/go-cloud-guard)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. |
-| **[`py-agentic-eval`](https://github.com/gchaitanyabharath9/py-agentic-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. |
+| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. |
+| **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. |
 
 These have tests, CI, a security policy and a code of conduct; they publish no performance numbers. Issues and pull requests are welcome.
 
