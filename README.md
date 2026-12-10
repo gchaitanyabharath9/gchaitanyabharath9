@@ -7,9 +7,11 @@
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-CHAITANYABHARATHGOPU-yellow.svg)](https://huggingface.co/CHAITANYABHARATHGOPU)
 [![Writing](https://img.shields.io/badge/Writing-Hashnode-2962ff.svg)](https://chaitanyabharathgopu.hashnode.dev)
 
-I build small, testable Rust components for the edge and for AI-agent infrastructure, and I publish what they do and where they fall short. The code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0. Every number is measured with the method and hardware stated in the repo or article.
+I build small, testable components, mostly in Rust (plus one Go and one Python project), for the edge and for AI-agent infrastructure, and I publish what they do and where they fall short. The code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0. Every number is measured with the method and hardware stated in the repo or article.
 
-## Open-source Rust
+## Open source
+
+### Rust, with published benchmarks
 
 | Project | What it does | Measured |
 | :--- | :--- | :--- |
@@ -17,7 +19,26 @@ I build small, testable Rust components for the edge and for AI-agent infrastruc
 | **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff using exact `Decimal` arithmetic and a SHA-256 fingerprint. | 1M rows end to end: 1,051 ms vs 4,146 ms in Python (3.9x), 1.8x less peak memory, on one machine |
 | **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Redacts query-string secrets, Bearer tokens and email addresses from Cloudflare Tail Worker logs (Rust, compiles to WASM). Not a general PII detector. | About 24-49x faster than a comparable Python regex version (medians on one machine) |
 
-Each repo ships with tests, CI, a security policy and a benchmark you can re-run.
+Each of these repos ships with tests, CI and a security policy, and each publishes a benchmark you can re-run.
+
+### More Rust libraries and CLIs
+
+| Project | What it does |
+| :--- | :--- |
+| **[`mcp-client-rust`](https://github.com/gchaitanyabharath9/mcp-client-rust)** | A small blocking MCP stdio client library and CLI: spawns a server, negotiates a protocol version, and uses its tools, resources and prompts. Tested against `mcp-guard-cli`'s server. |
+| **[`ollama-rust-router`](https://github.com/gchaitanyabharath9/ollama-rust-router)** | Rule-based router that picks a local Ollama model per task, with fallback models and retries. |
+| **[`ruftyi-hybrid-rag`](https://github.com/gchaitanyabharath9/ruftyi-hybrid-rag)** | In-memory hybrid retrieval: per-tenant BM25 and cosine vector search fused with Reciprocal Rank Fusion, with save/load and score explanations. |
+| **[`x12-edifact-zero`](https://github.com/gchaitanyabharath9/x12-edifact-zero)** | Borrowing tokenizer for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader. |
+| **[`rfp-shall-extractor`](https://github.com/gchaitanyabharath9/rfp-shall-extractor)** | Extracts "shall/must" obligation sentences from plain-text or Markdown RFPs, with exact line and byte citations. |
+
+### Go and Python
+
+| Project | What it does |
+| :--- | :--- |
+| **[`go-cloud-guard`](https://github.com/gchaitanyabharath9/go-cloud-guard)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. |
+| **[`py-agentic-eval`](https://github.com/gchaitanyabharath9/py-agentic-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. |
+
+These have tests, CI, a security policy and a code of conduct; they publish no performance numbers. Issues and pull requests are welcome.
 
 ## Writing
 
