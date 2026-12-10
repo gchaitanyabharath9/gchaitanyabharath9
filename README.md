@@ -1,6 +1,6 @@
 # Chaitanya Bharath Gopu
 
-**Enterprise & cloud architect · IEEE Senior Member** · Rust, Go, Python, Kubernetes · 19+ years of Java/Spring Boot and distributed systems
+**Independent researcher · IEEE Senior Member** · Rust, Go, Python, Kubernetes
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Bharath%20Gopu-blue.svg)](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/)
@@ -19,26 +19,26 @@ I build small, testable components, mostly in Rust (plus one Go and one Python p
 | **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff using exact `Decimal` arithmetic and a SHA-256 fingerprint. | 1M rows end to end: 1,051 ms vs 4,146 ms in Python (3.9x), 1.8x less peak memory, on one machine |
 | **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Redacts query-string secrets, Bearer tokens and email addresses from Cloudflare Tail Worker logs (Rust, compiles to WASM). Not a general PII detector. | About 24-49x faster than a comparable Python regex version (medians on one machine) |
 
-Each of these repos ships with tests, CI and a security policy, and each publishes a benchmark you can re-run.
+Each of these repos ships with tests, CI and a security policy, and each publishes a benchmark you can re-run. Install from crates.io: [mcp-guard-cli 0.4.0](https://crates.io/crates/mcp-guard-cli), [decimal-ledger-diff 0.2.0](https://crates.io/crates/decimal-ledger-diff), [cf-tail-pii-scrubber 0.2.1](https://crates.io/crates/cf-tail-pii-scrubber).
 
 ### More Rust libraries and CLIs
 
-| Project | What it does |
-| :--- | :--- |
-| **[`mcp-client-stdio`](https://github.com/gchaitanyabharath9/mcp-client-stdio)** | A small blocking MCP stdio client library and CLI: spawns a server, negotiates a protocol version, and uses its tools, resources and prompts. Tested against `mcp-guard-cli`'s server. |
-| **[`ollama-router`](https://github.com/gchaitanyabharath9/ollama-router)** | Rule-based router that picks a local Ollama model per task, with fallback models and retries. |
-| **[`hybrid-search`](https://github.com/gchaitanyabharath9/hybrid-search)** | In-memory hybrid retrieval: per-tenant BM25 and cosine vector search fused with Reciprocal Rank Fusion, with save/load and score explanations. |
-| **[`x12-edifact-parser`](https://github.com/gchaitanyabharath9/x12-edifact-parser)** | Borrowing tokenizer for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader. |
-| **[`rfp-requirements`](https://github.com/gchaitanyabharath9/rfp-requirements)** | Extracts "shall/must" obligation sentences from plain-text or Markdown RFPs, with exact line and byte citations. |
+| Project | What it does | Install |
+| :--- | :--- | :--- |
+| **[`mcp-client-stdio`](https://github.com/gchaitanyabharath9/mcp-client-stdio)** | A small blocking MCP stdio client library and CLI: spawns a server, negotiates a protocol version, and uses its tools, resources and prompts. Tested against `mcp-guard-cli`'s server. | [crates.io 0.3.0](https://crates.io/crates/mcp-client-stdio) |
+| **[`ollama-router`](https://github.com/gchaitanyabharath9/ollama-router)** | Rule-based router that picks a local Ollama model per task, with fallback models and retries. | [crates.io 0.3.0](https://crates.io/crates/ollama-router) |
+| **[`hybrid-search`](https://github.com/gchaitanyabharath9/hybrid-search)** | In-memory hybrid retrieval: per-tenant BM25 and cosine vector search fused with Reciprocal Rank Fusion, with save/load and score explanations. | [crates.io 0.3.0](https://crates.io/crates/hybrid-search) |
+| **[`x12-edifact-parser`](https://github.com/gchaitanyabharath9/x12-edifact-parser)** | Borrowing tokenizer for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader. | [crates.io 0.3.0](https://crates.io/crates/x12-edifact-parser) |
+| **[`rfp-requirements`](https://github.com/gchaitanyabharath9/rfp-requirements)** | Extracts "shall/must" obligation sentences from plain-text or Markdown RFPs, with exact line and byte citations. | [crates.io 0.3.0](https://crates.io/crates/rfp-requirements) |
 
 ### Go and Python
 
-| Project | What it does |
-| :--- | :--- |
-| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. |
-| **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. |
+| Project | What it does | Install |
+| :--- | :--- | :--- |
+| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. | [Go module v0.2.0](https://pkg.go.dev/github.com/gchaitanyabharath9/go-telemetry-redact) |
+| **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. | [release v0.3.1](https://github.com/gchaitanyabharath9/tool-call-eval/releases/tag/v0.3.1) |
 
-These have tests, CI, a security policy and a code of conduct; they publish no performance numbers. Issues and pull requests are welcome.
+These have tests, CI on Linux, macOS and Windows, coverage, dependency checks, a security policy and a code of conduct; they publish no performance numbers. Issues labelled *good first issue* are open for contributors, and outside pull requests have already been merged.
 
 ## Writing
 
