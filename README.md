@@ -14,8 +14,8 @@ I build small, testable Rust components for the edge and for AI-agent infrastruc
 | Project | What it does | Measured |
 | :--- | :--- | :--- |
 | **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** | Fail-closed policy checks for Model Context Protocol (MCP) tool calls: tool allowlists, read-only SQL rules (checked on the syntax tree, not with regexes) and tool pinning. Current release 0.4.0; 0.3.0 and 0.3.1 are yanked (advisory [GHSA-j2qx-v39v-r3q9](https://github.com/gchaitanyabharath9/mcp-guard-cli/security/advisories/GHSA-j2qx-v39v-r3q9)). | About 19-21x faster than a Python (sqlglot) baseline on the SQL checks, in-process on one machine; about 5.2 MB binary (Windows x86_64) |
-| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff using exact `Decimal` arithmetic and a SHA-256 fingerprint. | 1M rows end to end: 1,685 ms vs 6,393 ms in Python (3.8x), 1.8x less peak memory, on one machine |
-| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Redacts query-string secrets, Bearer tokens and email addresses from Cloudflare Tail Worker logs (Rust, compiles to WASM). Not a general PII detector. | About 11-21x faster than a comparable Python regex version (medians on one machine) |
+| **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** | Order-independent ledger diff using exact `Decimal` arithmetic and a SHA-256 fingerprint. | 1M rows end to end: 1,051 ms vs 4,146 ms in Python (3.9x), 1.8x less peak memory, on one machine |
+| **[`cf-tail-pii-scrubber`](https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber)** | Redacts query-string secrets, Bearer tokens and email addresses from Cloudflare Tail Worker logs (Rust, compiles to WASM). Not a general PII detector. | About 24-49x faster than a comparable Python regex version (medians on one machine) |
 
 Each repo ships with tests, CI, a security policy and a benchmark you can re-run.
 
