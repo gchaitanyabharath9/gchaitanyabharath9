@@ -7,7 +7,13 @@
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-CHAITANYABHARATHGOPU-yellow.svg)](https://huggingface.co/CHAITANYABHARATHGOPU)
 [![Writing](https://img.shields.io/badge/Writing-Hashnode-2962ff.svg)](https://chaitanyabharathgopu.hashnode.dev)
 
-I build small, testable components, mostly in Rust (plus one Go and one Python project), for the edge and for AI-agent infrastructure, and I publish what they do and where they fall short. The code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0. Every number is measured with the method and hardware stated in the repo or article.
+I build small, testable components for AI-agent tool calls and edge telemetry, mostly in Rust (plus one Go and one Python project); the policy and redaction tools fail closed. Each repository ships with tests and stated limits, and I publish what they do and where they fall short. The code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0. Every number is measured with the method and hardware stated in the repo or article.
+
+## Start here
+
+- **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** (`cargo install mcp-guard-cli`): Check an MCP `tools/call` JSON-RPC request against a YAML allowlist and read-only SQL policy in one command; see [the fail-closed policy article](https://chaitanyabharathgopu.hashnode.dev/fail-closed-policy-for-mcp-tool-calls-a-deterministic-gate-in-rust-and-the-sql-holes-i-found-writing-it).
+- **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** (`cargo install decimal-ledger-diff`): Diff two CSV ledgers with exact `Decimal` arithmetic and get an order-independent SHA-256 fingerprint; see [the exact-money article](https://chaitanyabharathgopu.hashnode.dev/exact-money-in-rust-order-independent-ledger-diffs-without-f64-decimal-vs-integer-cents-measured).
+- **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (`pip install tool-call-eval`): Run a JSONL suite of agent tool-call cases against a guard and report allow/deny accuracy with CI thresholds.
 
 ## Open source
 
@@ -35,7 +41,7 @@ Each of these repos ships with tests, CI and a security policy, and each publish
 
 | Project | What it does | Install |
 | :--- | :--- | :--- |
-| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. | [Go module v0.2.0](https://pkg.go.dev/github.com/gchaitanyabharath9/go-telemetry-redact) |
+| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. <!-- after v0.3.0: mention slog handler --> | [Go module v0.2.0](https://pkg.go.dev/github.com/gchaitanyabharath9/go-telemetry-redact) |
 | **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. | [PyPI 0.3.1](https://pypi.org/project/tool-call-eval/) |
 
 These have tests, CI on Linux, macOS and Windows, coverage, dependency checks, a security policy and a code of conduct; they publish no performance numbers. Issues labelled *good first issue* are open for contributors, and outside pull requests have already been merged.
