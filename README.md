@@ -42,7 +42,7 @@ Each of these repos ships with tests, CI and a security policy, and each publish
 
 | Project | What it does | Install |
 | :--- | :--- | :--- |
-| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a minimal mutual-TLS TCP relay. <!-- after v0.3.0: mention slog handler --> | [Go module v0.2.0](https://pkg.go.dev/github.com/gchaitanyabharath9/go-telemetry-redact) |
+| **[`go-telemetry-redact`](https://github.com/gchaitanyabharath9/go-telemetry-redact)** (Go) | Library and CLI that redacts secrets from telemetry text (log lines, span attributes, JSON), plus a `log/slog` handler that scrubs each record, and a minimal mutual-TLS TCP relay. | [Go module v0.3.0](https://pkg.go.dev/github.com/gchaitanyabharath9/go-telemetry-redact) |
 | **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (Python) | Evaluation harness that runs JSONL test cases through an agent tool-call check and reports how often it allowed or denied correctly, with CI thresholds and JUnit output. | [PyPI 0.3.1](https://pypi.org/project/tool-call-eval/) |
 
 These have tests, CI on Linux, macOS and Windows, coverage, dependency checks, a security policy and a code of conduct; they publish no performance numbers. Issues labelled *good first issue* are open for contributors, and outside pull requests have already been merged.
