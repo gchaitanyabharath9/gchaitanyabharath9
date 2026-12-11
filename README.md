@@ -1,7 +1,8 @@
 # Chaitanya Bharath Gopu
 
-**Independent researcher · IEEE Senior Member** · Rust, Go, Python, Kubernetes
+**Java Technical Consultant & Cloud Architect · Independent researcher · IEEE Senior Member** · Rust, Go, Python, Kubernetes
 
+[![Website](https://img.shields.io/badge/Website-gchaitanyabharath9.github.io-0f172a.svg)](https://gchaitanyabharath9.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Bharath%20Gopu-blue.svg)](https://www.linkedin.com/in/chaitanya-bharath-gopu-64986416/)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-CHAITANYABHARATHGOPU-yellow.svg)](https://huggingface.co/CHAITANYABHARATHGOPU)
@@ -11,7 +12,7 @@ I build small, testable components for AI-agent tool calls and edge telemetry, m
 
 ## Start here
 
-- **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** (`cargo install mcp-guard-cli`): Check an MCP `tools/call` JSON-RPC request against a YAML allowlist and read-only SQL policy in one command; see [the fail-closed policy article](https://chaitanyabharathgopu.hashnode.dev/fail-closed-policy-for-mcp-tool-calls-a-deterministic-gate-in-rust-and-the-sql-holes-i-found-writing-it).
+- **[`mcp-guard-cli`](https://github.com/gchaitanyabharath9/mcp-guard-cli)** (`cargo install mcp-guard-cli` or `docker run ghcr.io/gchaitanyabharath9/mcp-guard-cli`): Check an MCP `tools/call` JSON-RPC request against a YAML allowlist and read-only SQL policy in one command; see [the fail-closed policy article](https://chaitanyabharathgopu.hashnode.dev/fail-closed-policy-for-mcp-tool-calls-a-deterministic-gate-in-rust-and-the-sql-holes-i-found-writing-it).
 - **[`decimal-ledger-diff`](https://github.com/gchaitanyabharath9/decimal-ledger-diff)** (`cargo install decimal-ledger-diff`): Diff two CSV ledgers with exact `Decimal` arithmetic and get an order-independent SHA-256 fingerprint; see [the exact-money article](https://chaitanyabharathgopu.hashnode.dev/exact-money-in-rust-order-independent-ledger-diffs-without-f64-decimal-vs-integer-cents-measured).
 - **[`tool-call-eval`](https://github.com/gchaitanyabharath9/tool-call-eval)** (`pip install tool-call-eval`): Run a JSONL suite of agent tool-call cases against a guard and report allow/deny accuracy with CI thresholds.
 
