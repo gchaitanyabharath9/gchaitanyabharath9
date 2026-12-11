@@ -7,7 +7,7 @@
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-CHAITANYABHARATHGOPU-yellow.svg)](https://huggingface.co/CHAITANYABHARATHGOPU)
 [![Writing](https://img.shields.io/badge/Writing-Hashnode-2962ff.svg)](https://chaitanyabharathgopu.hashnode.dev)
 
-I build small, deterministic, fail-closed components for AI-agent tool calls and edge telemetry, mostly in Rust (plus one Go and one Python project). Each repository ships with tests, stated limits, and re-runnable benchmarks where numbers are given; the code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0.
+I build small, testable components for AI-agent tool calls and edge telemetry, mostly in Rust (plus one Go and one Python project); the policy and redaction tools fail closed. Each repository ships with tests and stated limits, and I publish what they do and where they fall short. The code and Hugging Face items below are Apache-2.0 and the preprints are CC BY 4.0. Every number is measured with the method and hardware stated in the repo or article.
 
 ## Start here
 
