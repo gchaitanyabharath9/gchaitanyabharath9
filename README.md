@@ -1,6 +1,6 @@
 # Chaitanya Bharath Gopu
 
-**Java Technical Consultant & Cloud Architect · Independent researcher · IEEE Senior Member** · Rust, Go, Python, Kubernetes
+**Java Technical Consultant & Cloud Architect · Open-source author · IEEE Senior Member** · Rust, Go, Python, Kubernetes
 
 [![Website](https://img.shields.io/badge/Website-gchaitanyabharath9.github.io-0f172a.svg)](https://gchaitanyabharath9.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
