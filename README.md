@@ -62,7 +62,7 @@ Analytical and simulation studies on distributed-systems reliability. Each recor
 - [How Much Do Cells Buy? Blast Radius and Availability Limits of a Four-Plane Reference Architecture](https://doi.org/10.5281/zenodo.24950540) (2026)
 - [Fail-Closed Gates and Unblockable Rollback for Staged Modernization: Proofs, Exhaustive Checks, Code Conformance and a Simulation](https://doi.org/10.5281/zenodo.24950554) (2026)
 - [Recall, Storage and Budget Limits of Error-Biased Tail Sampling: Analysis, Collector Measurements and a Public-Trace Check](https://doi.org/10.5281/zenodo.24950556) (2026)
-- [Residual Risk of Layered Policy Gates: Bounds on Undetected Violations Under Dependence](https://doi.org/10.5281/zenodo.24950559) (2026)
+- [Different Rules, Same Blind Spots: Measured Common-Mode Failure of Infrastructure-as-Code Misconfiguration Detectors](https://doi.org/10.5281/zenodo.24950559) (2026)
 - [Bounding Cutover Loss by Cohort Fraction in Strangler-Style Traffic Shifting](https://doi.org/10.5281/zenodo.24950561) (2026)
 - [The Resilience Premium as a Control Set-Point: Closed-Form Headroom and the Stability Region of a PI Capacity Controller](https://doi.org/10.5281/zenodo.24950563) (2026)
 
