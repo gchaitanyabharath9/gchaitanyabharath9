@@ -1,6 +1,6 @@
 # Chaitanya Bharath Gopu
 
-**Multi-Cloud Architect · OpenShift, AWS, Azure · Independent Researcher · IEEE Senior Member · Open-source Rust, Go and Python tools and preprints · GCP, OCI**
+**Multi-Cloud Architect · OpenShift, AWS, Azure, GCP and OCI · Independent Researcher · IEEE Senior Member · Open-source Rust, Go and Python tools and preprints**
 
 [![Website](https://img.shields.io/badge/Website-gchaitanyabharath9.github.io-0f172a.svg)](https://gchaitanyabharath9.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
@@ -73,6 +73,15 @@ Smoke-test datasets and one small classifier. These are pipeline demonstrations,
 - [`mcp-guard-classifier-onnx`](https://huggingface.co/CHAITANYABHARATHGOPU/mcp-guard-classifier-onnx): TF-IDF + logistic regression exported to ONNX, trained on synthetic template data.
 - [`mcp-tool-poisoning-eval`](https://huggingface.co/datasets/CHAITANYABHARATHGOPU/mcp-tool-poisoning-eval): 500 synthetic rows for testing MCP tool-call checks.
 - [`mcp-trust-playground`](https://huggingface.co/spaces/CHAITANYABHARATHGOPU/mcp-trust-playground): a rule-based demo Space.
+
+## Clouds, patterns and AI agents (personal lab)
+
+A Java 21 claims platform on made-up data, not yet published, which I use to try things end to end:
+
+- **Clouds:** run end to end on Amazon EKS, Azure AKS, Google GKE Autopilot and an OpenShift sandbox, and moved to a Kubernetes cluster on Oracle Cloud Arm VMs. Short test runs, built and removed with Terraform.
+- **Design patterns:** outbox and inbox, saga with compensation, strangler fig, idempotent APIs, circuit breaker, ports and adapters.
+- **Security patterns:** OIDC, least-privilege IAM and workload identity, secrets managers, KMS, network policies, WAF.
+- **AI patterns:** human-in-the-loop agents (Java and LangGraph), default-deny tool calls, hybrid RAG, a model gateway with fallback and cost limits, evaluation gates, red-team regression tests, PII redaction.
 
 ## How I work
 
