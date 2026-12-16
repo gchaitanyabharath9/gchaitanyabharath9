@@ -1,6 +1,6 @@
 # Chaitanya Bharath Gopu
 
-**Multi-Cloud Architect · OpenShift, AWS, Azure, GCP, OCI · Independent researcher · IEEE Senior Member** · Rust, Go, Python, Kubernetes
+**Multi-Cloud Architect · OpenShift, AWS, Azure, GCP and OCI · Independent Researcher · IEEE Senior Member · Open-source Rust, Go and Python tools and preprints**
 
 [![Website](https://img.shields.io/badge/Website-gchaitanyabharath9.github.io-0f172a.svg)](https://gchaitanyabharath9.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2511--3850-green.svg)](https://orcid.org/0009-0004-2511-3850)
